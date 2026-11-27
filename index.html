@@ -4,236 +4,289 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfólio</title>
+    <meta name="description" content="Portfólio de Matheus Dorigan Paiato, Técnico em Desenvolvimento de Sistemas em formação.">
+    <meta name="theme-color" content="#090979">
+    <title>Matheus Paiato | Portfólio</title>
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <noscript><style>#loader{display:none!important}</style></noscript>
 </head>
 
-<body>
-
-    <header>
-        <h1>Meu Portfólio</h1>
-        <nav>
-            <ul>
-                <li><a href="#sobre">Sobre</a></li>
-                <li><a href="#formacao">Formação</a></li>
-                <li><a href="#projetos">Projetos</a></li>
-                <li><a href="#hobbies">Hobbies</a></li>
-                <li><a href="#contato">Fale Comigo</a></li>
-                <li><a href="#redes">Redes Sociais</a></li>
-            </ul>
-        </nav>
-    </header>
-
-    <br>
-
-    <div class="conteudo" id="sobre">
-        <img src="./img/matheus.jpeg" alt="Minha imagem">
-
-        <div class="texto">
-            <p class="bem-vindo">Bem-Vindos</p>
-            <br>
-            <br>
-
-            <h1>Matheus Dorigan Paiato</h1>
-            <br>
-
-            <h2>Tec. Desenvolvimento de Sistemas em Formação</h2>
+<body class="carregando">
+    <div id="loader" role="status" aria-live="polite">
+        <div class="loader-conteudo">
+            <div class="spinner" aria-hidden="true"></div>
+            <p class="loader-texto">Carregando portfólio...</p>
+            <div class="loader-barra"><span id="loader-progresso"></span></div>
+            <span class="loader-porcentagem" id="loader-porcentagem">0%</span>
         </div>
     </div>
 
-
-    <section class="formacao" id="formacao">
-        <div class="container-formacao">
-            <div class="informacoes">
-                <h1>Formação</h1>
-
-                <div class="formacao-item">
-                    <h2>Ensino Fundamental</h2>
-                    <p>Ensino fundamental completo</p>
-                </div>
-
-                <div class="formacao-item">
-                    <h2>FMT</h2>
-                    <p>Formalizante para o mundo de trabalho</p>
-                </div>
-
-                <div class="formacao-item">
-                    <h2>Inglês</h2>
-                    <p>Inglês intermediário</p>
-                </div>
-
-                <div class="formacao-item">
-                    <h2>Administração</h2>
-                    <p>Curso de administração</p>
-                </div>
-
-                <div class="formacao-item">
-                    <h2>Química</h2>
-                    <p>Curso de Química</p>
-                </div>
-            </div>
-            <div class="homer">
-                <img class="gif-homer" src="./img/gif-homer.gif" alt="GIF">
-            </div>
+    <header id="topo">
+        <div class="header-inner">
+            <h1 class="logo">Meu Portfólio</h1>
+            <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <nav id="menu">
+                <ul>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#formacao">Formação</a></li>
+                    <li><a href="#cursos">Cursos</a></li>
+                    <li><a href="#habilidades">Habilidades</a></li>
+                    <li><a href="#projetos">Projetos</a></li>
+                    <li><a href="#hobbies">Hobbies</a></li>
+                    <li><a href="#contato">Fale Comigo</a></li>
+                    <li><a href="#redes">Redes Sociais</a></li>
+                </ul>
+            </nav>
         </div>
-    </section>
+    </header>
 
-
-    <section class="skill">
-        <div class="skills">
-            <h1>Minhas Habilidades</h1>
-
-            <ul>
-                <li>
-                    <h3>HTML</h3>
-                    <span class="barras">
-                        <span class="html"></span>
-                    </span>
-                </li>
-
-                <li>
-                    <h3>CSS</h3>
-                    <span class="barras">
-                        <span class="css"></span>
-                    </span>
-                </li>
-
-                <li>
-                    <h3>JAVASCRIPT</h3>
-                    <span class="barras">
-                        <span class="java"></span>
-                    </span>
-                </li>
-
-                <li>
-                    <h3>C</h3>
-                    <span class="barras">
-                        <span class="c"></span>
-                    </span>
-                </li>
-            </ul>
-        </div>
-    </section>
-
-    <section id="projetos">
-        <div class="container">
-            <h2>Meus Projetos</h2>
-
-            <div class="cards">
-                <div class="card">
-                    <h3>Better Task</h3>
-                    <p>
-                        Projeto escolar para organização do sistema de
-                        tarefas de casa e trabalhos. (Shark-Tank)
-                    </p>
-                </div>
-                <div class="card">
-                    <h3>Listas em C</h3>
-                    <p>
-                        Listas de atividades de LOP (Logica de Programação) em C no SENAI 2026. 
-                    </p>
+    <main>
+        <div class="conteudo reveal" id="sobre">
+            <img src="./img/matheus.jpeg" alt="Foto de Matheus Dorigan Paiato">
+            <div class="texto">
+                <p class="bem-vindo">Bem-Vindos</p>
+                <h1>Matheus Dorigan Paiato</h1>
+                <h2>
+                    <span id="digitando" data-frases='["Tec. Desenvolvimento de Sistemas em Formação","Estudante de Programação","Apaixonado por Tecnologia"]'>Tec. Desenvolvimento de Sistemas em Formação</span><span class="cursor">|</span>
+                </h2>
+                <div class="botoes-hero">
+                    <a href="#projetos" class="btn">Ver projetos</a>
+                    <a href="#contato" class="btn btn-outline">Fale comigo</a>
                 </div>
             </div>
         </div>
-    </section>
 
-    <section id="hobbies">
-        <div class="container">
-            <h2>Meus Hobbies</h2>
+        <section class="formacao reveal" id="formacao">
+            <div class="container">
+                <h2>Formação Acadêmica</h2>
 
-            <br>
+                <div class="formacao-item">
+                    <h3>Ensino Fundamental Completo</h3>
+                    <p>SESI — Amparo/SP</p>
+                    <span class="status concluido">Concluído</span>
+                </div>
 
-            <div class="hobbies">
+                <div class="formacao-item">
+                    <h3>Técnico em Desenvolvimento de Sistemas</h3>
+                    <p>SESI-SENAI — Amparo/SP</p>
+                    <span class="status andamento">Em andamento</span>
+                </div>
 
-                <div class="hobby">
-                    <i class="fa-solid fa-gamepad"></i>
+                <div class="formacao-item">
+                    <h3>Ensino Médio</h3>
+                    <p>SESI — Amparo/SP</p>
+                    <span class="status andamento">Em andamento</span>
+                </div>
+            </div>
+        </section>
 
-                    <div>
-                        <h3>Jogar</h3>
-                        <p>Jogar jogos eletrônicos</p>
+        <section class="reveal" id="cursos">
+            <div class="container">
+                <h2>Cursos Complementares</h2>
+
+                <div class="cursos">
+                    <div class="curso">
+                        <span class="curso-inst">IFRS — Plataforma Aprenda Mais</span>
+                        <h3>Química Ambiental</h3>
+                        <div class="curso-info"><span>30h</span><span>27/10/2026 – 03/11/2026</span></div>
                     </div>
 
-                    <img class="gifs" src="./img/gameplay.gif" alt="Gameplay">
-                </div>
-
-                <div class="hobby">
-                    <i class="fa-solid fa-music"></i>
-
-                    <div>
-                        <h3>Músicas</h3>
-                        <p>Escutar músicas</p>
+                    <div class="curso">
+                        <span class="curso-inst">IFRS — Plataforma Aprenda Mais</span>
+                        <h3>Química</h3>
+                        <div class="curso-info"><span>40h</span><span>25/05/2026 – 02/06/2026</span></div>
                     </div>
 
-                    <img class="gifs" src="./img/hamster.gif" alt="Hamster">
-                </div>
-
-                <div class="hobby">
-                    <i class="fa-brands fa-twitch"></i>
-
-                    <div>
-                        <h3>Twitch</h3>
-                        <p>Assisto lives pela Twitch</p>
+                    <div class="curso">
+                        <span class="curso-inst">Exalta Cursos</span>
+                        <h3>Logística V4</h3>
+                        <div class="curso-info"><span>12h</span><span>06/05/2025 – 04/08/2025</span></div>
                     </div>
 
-                    <img class="gifs" src="./img/alanzoka1.gif" alt="Twitch">
-                </div>
+                    <div class="curso">
+                        <span class="curso-inst">Exalta Cursos</span>
+                        <h3>Administração V4</h3>
+                        <div class="curso-info"><span>12h</span><span>17/03/2025 – 22/04/2025</span></div>
+                    </div>
 
+                    <div class="curso">
+                        <span class="curso-inst">UNIFIA / ESPRO — Amparo/SP</span>
+                        <h3>FMT para o Mundo do Trabalho</h3>
+                        <div class="curso-info"><span>100h</span><span>09/09/2024</span></div>
+                    </div>
+                </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <section id="contato">
-        <div class="container">
-            <h2>Fale comigo</h2>
+        <section class="skill reveal" id="habilidades">
+            <div class="skills">
+                <h1>Minhas Habilidades</h1>
+                <p class="skills-sub">Tecnologias que eu uso e estou aprendendo</p>
 
-            <form>
-                <label for="nome">Nome:</label>
-                <input type="text" id="nome" required>
+                <ul class="skills-lista">
+                    <li class="skill-item" style="--i:0">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="Logo JavaScript" loading="lazy">
+                        <span>JavaScript</span>
+                    </li>
+                    <li class="skill-item" style="--i:1">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="Logo HTML" loading="lazy">
+                        <span>HTML</span>
+                    </li>
+                    <li class="skill-item" style="--i:2">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="Logo CSS" loading="lazy">
+                        <span>CSS</span>
+                    </li>
+                    <li class="skill-item" style="--i:3">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="Logo SQL" loading="lazy">
+                        <span>SQL</span>
+                    </li>
+                    <li class="skill-item" style="--i:4">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" alt="Logo C" loading="lazy">
+                        <span>C</span>
+                    </li>
+                    <li class="skill-item" style="--i:5">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="Logo GitHub" class="invert" loading="lazy">
+                        <span>GitHub</span>
+                    </li>
+                    <li class="skill-item" style="--i:5">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Logo GitHub" class="invert" loading="lazy">
+                        <span>GitHub</span>
+                    </li>
+                    <li class="skill-item" style="--i:5">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" alt="Logo GitHub" class="invert" loading="lazy">
+                        <span>Git</span>
+                    </li>
+                </ul>
+            </div>
+        </section>
 
-                <label for="email">Email:</label>
-                <input type="email" id="email" required>
+        <section id="projetos" class="reveal">
+            <div class="container">
+                <h2>Meus Projetos</h2>
 
-                <label for="mensagem">Mensagem:</label>
-                <textarea id="mensagem" required></textarea>
+                <div class="cards">
+                    <div class="card">
+                        <h3>Better Task</h3>
+                        <p>
+                            Projeto escolar para organização do sistema de
+                            tarefas de casa e trabalhos. (Shark-Tank)
+                        </p>
+                        <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Node.js</span><span>MySql</span></div>
+                        <div class="card-links">
+                            <a class="card-link" href="https://github.com/matheuszinpaiato-maker/Better-Task" target="_blank" rel="noopener noreferrer">Código</a>
+                        </div>
+                    </div>
 
-                <button type="submit">
-                    Enviar
-                </button>
-            </form>
-        </div>
-    </section>
+                    <div class="card">
+                        <h3>SENAI - A Era da Extinção</h3>
+                        <p>
+                            Jogo 2D desenvolvido em HTML e JavaScript no SENAI.
+                        </p>
+                        <div class="tags"><span>HTML</span></div>
+                        <div class="card-links">
+                            <a class="card-link" href="https://leandroimenes.github.io/SENAI-A-Era-da-Extincao/" target="_blank" rel="noopener noreferrer">Jogar</a>
+                            <a class="card-link" href="https://github.com/LeandroImenes/SENAI-A-Era-da-Extincao" target="_blank" rel="noopener noreferrer">Código</a>
+                        </div>
+                    </div>
 
-    <ul class="wrapper" id="redes">
+                    <div class="card">
+                        <h3>Retro Games</h3>
+                        <p>
+                            Projeto de jogos retrô com servidor em Node.js e banco de dados SQL.
+                        </p>
+                        <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>SQL</span></div>
+                        <div class="card-links">
+                            <a class="card-link" href="https://github.com/matheuszinpaiato-maker/retro_games" target="_blank" rel="noopener noreferrer">Código</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-        <a href="https://github.com/matheuszinpaiato-maker" target="_blank">
+        <section id="hobbies" class="reveal">
+            <div class="container">
+                <h2>Meus Hobbies</h2>
+
+                <div class="hobbies">
+                    <div class="hobby">
+                        <i class="fa-solid fa-gamepad"></i>
+                        <div>
+                            <h3>Jogar</h3>
+                            <p>Jogar jogos eletrônicos</p>
+                        </div>
+                    </div>
+
+                    <div class="hobby">
+                        <i class="fa-solid fa-music"></i>
+                        <div>
+                            <h3>Músicas</h3>
+                            <p>Escutar músicas</p>
+                        </div>
+                    </div>
+
+                    <div class="hobby">
+                        <i class="fa-brands fa-twitch"></i>
+                        <div>
+                            <h3>Twitch</h3>
+                            <p>Assisto lives pela Twitch</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato" class="reveal">
+            <div class="container">
+                <h2>Fale comigo</h2>
+
+                <form id="form-contato" novalidate>
+                    <label for="nome">Nome:</label>
+                    <input type="text" id="nome" placeholder="Seu nome" required>
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" placeholder="seu@email.com" required>
+
+                    <label for="mensagem">Mensagem:</label>
+                    <textarea id="mensagem" placeholder="Escreva sua mensagem..." required></textarea>
+
+                    <button type="submit">Enviar <i class="fa-solid fa-paper-plane"></i></button>
+                    <p class="form-status" id="form-status" role="alert"></p>
+                </form>
+            </div>
+        </section>
+
+        <ul class="wrapper" id="redes">
             <li class="icon github">
-                <span class="tooltip">GitHub</span>
-                <i class="fa-brands fa-github"></i>
+                <a href="https://github.com/matheuszinpaiato-maker" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                    <span class="tooltip">GitHub</span>
+                    <i class="fa-brands fa-github"></i>
+                </a>
             </li>
-        </a>
-
-        <a href="https://wa.me/5519971099241" target="_blank">
             <li class="icon whatsapp">
-                <span class="tooltip">whatsApp</span>
-                <i class="fa-brands fa-whatsapp"></i>
+                <a href="https://wa.me/5519971099241" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                    <span class="tooltip">WhatsApp</span>
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
             </li>
-        </a>
-
-        <a href="https://www.instagram.com/matheus_paiat0/" target="_blank">
             <li class="icon instagram">
-                <span class="tooltip">Instagram</span>
-                <i class="fa-brands fa-instagram"></i>
+                <a href="https://www.instagram.com/matheus_paiat0/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                    <span class="tooltip">Instagram</span>
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
             </li>
-        </a>
+        </ul>
+    </main>
 
-    </ul>
-    <script src="https://kit.fontawesome.com/SEU_CODIGO.js" crossorigin="anonymous"></script>
+    <button id="voltar-topo" aria-label="Voltar ao topo"><i class="fa-solid fa-chevron-up"></i></button>
 
     <footer>
-        <p>&copy; 2026 Meu Portfólio</p>
+        <p>&copy; 2026 Matheus Dorigan Paiato</p>
     </footer>
 
+    <script src="script.js"></script>
 </body>
 
 </html>
